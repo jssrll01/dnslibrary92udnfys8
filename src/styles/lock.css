@@ -1,0 +1,4 @@
+html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+*{touch-action:pan-x pan-y}
+input,textarea,select{-webkit-user-select:text;user-select:text}
+img,svg,a{-webkit-user-drag:none;user-drag:none}

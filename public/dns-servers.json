@@ -1,0 +1,4481 @@
+[
+  {
+    "id": "cloudflare-standard",
+    "name": "Cloudflare Standard",
+    "provider": "Cloudflare",
+    "description": "Public DNS resolver focused on speed and privacy.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "1.1.1.1",
+        "1.0.0.1"
+      ],
+      "ipv6": [
+        "2606:4700:4700::1111",
+        "2606:4700:4700::1001"
+      ],
+      "dns_over_tls": [
+        "one.one.one.one"
+      ],
+      "dns_over_https": [
+        "https://cloudflare-dns.com/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://www.cloudflare.com/privacypolicy/"
+    },
+    "links": {
+      "website": "https://one.one.one.one/",
+      "documentation": "https://developers.cloudflare.com/1.1.1.1/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cloudflare-malware",
+    "name": "Cloudflare Malware Blocking",
+    "provider": "Cloudflare",
+    "description": "Blocks known malware and phishing domains.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "1.1.1.2",
+        "1.0.0.2"
+      ],
+      "ipv6": [
+        "2606:4700:4700::1112",
+        "2606:4700:4700::1002"
+      ],
+      "dns_over_tls": [
+        "security.cloudflare-dns.com"
+      ],
+      "dns_over_https": [
+        "https://security.cloudflare-dns.com/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://www.cloudflare.com/privacypolicy/"
+    },
+    "links": {
+      "website": "https://one.one.one.one/",
+      "documentation": "https://developers.cloudflare.com/1.1.1.1/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cloudflare-family",
+    "name": "Cloudflare Family",
+    "provider": "Cloudflare",
+    "description": "Blocks malware, phishing and adult content.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "1.1.1.3",
+        "1.0.0.3"
+      ],
+      "ipv6": [
+        "2606:4700:4700::1113",
+        "2606:4700:4700::1003"
+      ],
+      "dns_over_tls": [
+        "family.cloudflare-dns.com"
+      ],
+      "dns_over_https": [
+        "https://family.cloudflare-dns.com/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://www.cloudflare.com/privacypolicy/"
+    },
+    "links": {
+      "website": "https://one.one.one.one/",
+      "documentation": "https://developers.cloudflare.com/1.1.1.1/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "google-public-dns",
+    "name": "Google Public DNS",
+    "provider": "Google",
+    "description": "Google's public recursive resolver.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "8.8.8.8",
+        "8.8.4.4"
+      ],
+      "ipv6": [
+        "2001:4860:4860::8888",
+        "2001:4860:4860::8844"
+      ],
+      "dns_over_tls": [
+        "dns.google"
+      ],
+      "dns_over_https": [
+        "https://dns.google/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": true,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://developers.google.com/speed/public-dns/privacy"
+    },
+    "links": {
+      "website": "https://developers.google.com/speed/public-dns",
+      "documentation": "https://developers.google.com/speed/public-dns/docs/using"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "google-dns64",
+    "name": "Google Public DNS64",
+    "provider": "Google",
+    "description": "IPv6-only DNS64 resolver for NAT64 networks.",
+    "category": [
+      "public",
+      "ipv6",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [],
+      "ipv6": [
+        "2001:4860:4860::6464",
+        "2001:4860:4860::64"
+      ],
+      "dns_over_tls": [
+        "dns64.dns.google"
+      ],
+      "dns_over_https": [
+        "https://dns64.dns.google/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": true,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://developers.google.com/speed/public-dns",
+      "documentation": "https://developers.google.com/speed/public-dns/docs/dns64"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "quad9-recommended",
+    "name": "Quad9 Recommended",
+    "provider": "Quad9",
+    "description": "Malware-blocking, DNSSEC-validating, privacy-focused resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "9.9.9.9",
+        "149.112.112.112"
+      ],
+      "ipv6": [
+        "2620:fe::fe",
+        "2620:fe::9"
+      ],
+      "dns_over_tls": [
+        "dns.quad9.net"
+      ],
+      "dns_over_https": [
+        "https://dns.quad9.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://quad9.net/privacy/policy/"
+    },
+    "links": {
+      "website": "https://quad9.net/",
+      "documentation": "https://docs.quad9.net/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "quad9-ecs",
+    "name": "Quad9 Secured with ECS",
+    "provider": "Quad9",
+    "description": "Quad9 with malware blocking and EDNS client subnet for better CDN routing.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "9.9.9.11",
+        "149.112.112.11"
+      ],
+      "ipv6": [
+        "2620:fe::11",
+        "2620:fe::fe:11"
+      ],
+      "dns_over_tls": [
+        "dns11.quad9.net"
+      ],
+      "dns_over_https": [
+        "https://dns11.quad9.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": true,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://quad9.net/privacy/policy/"
+    },
+    "links": {
+      "website": "https://quad9.net/",
+      "documentation": "https://docs.quad9.net/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "quad9-unsecured",
+    "name": "Quad9 Unsecured",
+    "provider": "Quad9",
+    "description": "Quad9 without threat blocking.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "9.9.9.10",
+        "149.112.112.10"
+      ],
+      "ipv6": [
+        "2620:fe::10",
+        "2620:fe::fe:10"
+      ],
+      "dns_over_tls": [
+        "dns10.quad9.net"
+      ],
+      "dns_over_https": [
+        "https://dns10.quad9.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://quad9.net/privacy/policy/"
+    },
+    "links": {
+      "website": "https://quad9.net/",
+      "documentation": "https://docs.quad9.net/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "opendns-standard",
+    "name": "OpenDNS Standard",
+    "provider": "Cisco OpenDNS",
+    "description": "Cisco's public resolver.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "208.67.222.222",
+        "208.67.220.220"
+      ],
+      "ipv6": [
+        "2620:119:35::35",
+        "2620:119:53::53"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [
+        "https://doh.opendns.com/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.opendns.com/",
+      "documentation": "https://support.opendns.com/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "opendns-familyshield",
+    "name": "OpenDNS FamilyShield",
+    "provider": "Cisco OpenDNS",
+    "description": "Preconfigured adult content blocking.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "208.67.222.123",
+        "208.67.220.123"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [
+        "https://doh.familyshield.opendns.com/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.opendns.com/home-internet-security/",
+      "documentation": "https://support.opendns.com/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "adguard-default",
+    "name": "AdGuard DNS Default",
+    "provider": "AdGuard",
+    "description": "Blocks ads, trackers and malicious domains.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "94.140.14.14",
+        "94.140.15.15"
+      ],
+      "ipv6": [
+        "2a10:50c0::ad1:ff",
+        "2a10:50c0::ad2:ff"
+      ],
+      "dns_over_tls": [
+        "dns.adguard-dns.com"
+      ],
+      "dns_over_https": [
+        "https://dns.adguard-dns.com/dns-query"
+      ],
+      "dns_over_quic": [
+        "quic://dns.adguard-dns.com"
+      ]
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://adguard.com/privacy/dns.html"
+    },
+    "links": {
+      "website": "https://adguard-dns.io/",
+      "documentation": "https://adguard-dns.io/kb/general/dns-providers/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "adguard-family",
+    "name": "AdGuard DNS Family",
+    "provider": "AdGuard",
+    "description": "Default filtering plus adult content blocking and safe search.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "94.140.14.15",
+        "94.140.15.16"
+      ],
+      "ipv6": [
+        "2a10:50c0::bad1:ff",
+        "2a10:50c0::bad2:ff"
+      ],
+      "dns_over_tls": [
+        "family.adguard-dns.com"
+      ],
+      "dns_over_https": [
+        "https://family.adguard-dns.com/dns-query"
+      ],
+      "dns_over_quic": [
+        "quic://family.adguard-dns.com"
+      ]
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": true
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://adguard.com/privacy/dns.html"
+    },
+    "links": {
+      "website": "https://adguard-dns.io/",
+      "documentation": "https://adguard-dns.io/kb/general/dns-providers/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "adguard-nonfiltering",
+    "name": "AdGuard DNS Non-filtering",
+    "provider": "AdGuard",
+    "description": "AdGuard resolver with no filtering.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "94.140.14.140",
+        "94.140.14.141"
+      ],
+      "ipv6": [
+        "2a10:50c0::1:ff",
+        "2a10:50c0::2:ff"
+      ],
+      "dns_over_tls": [
+        "unfiltered.adguard-dns.com"
+      ],
+      "dns_over_https": [
+        "https://unfiltered.adguard-dns.com/dns-query"
+      ],
+      "dns_over_quic": [
+        "quic://unfiltered.adguard-dns.com"
+      ]
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://adguard.com/privacy/dns.html"
+    },
+    "links": {
+      "website": "https://adguard-dns.io/",
+      "documentation": "https://adguard-dns.io/kb/general/dns-providers/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cleanbrowsing-security",
+    "name": "CleanBrowsing Security",
+    "provider": "CleanBrowsing",
+    "description": "Blocks malware and phishing.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "185.228.168.9",
+        "185.228.169.9"
+      ],
+      "ipv6": [
+        "2a0d:2a00:1::2",
+        "2a0d:2a00:2::2"
+      ],
+      "dns_over_tls": [
+        "security-filter-dns.cleanbrowsing.org"
+      ],
+      "dns_over_https": [
+        "https://doh.cleanbrowsing.org/doh/security-filter/"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://cleanbrowsing.org/",
+      "documentation": "https://cleanbrowsing.org/guides/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cleanbrowsing-adult",
+    "name": "CleanBrowsing Adult Filter",
+    "provider": "CleanBrowsing",
+    "description": "Blocks adult content and malicious domains.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "185.228.168.10",
+        "185.228.169.11"
+      ],
+      "ipv6": [
+        "2a0d:2a00:1::1",
+        "2a0d:2a00:2::1"
+      ],
+      "dns_over_tls": [
+        "adult-filter-dns.cleanbrowsing.org"
+      ],
+      "dns_over_https": [
+        "https://doh.cleanbrowsing.org/doh/adult-filter/"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://cleanbrowsing.org/",
+      "documentation": "https://cleanbrowsing.org/guides/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cleanbrowsing-family",
+    "name": "CleanBrowsing Family Filter",
+    "provider": "CleanBrowsing",
+    "description": "Strict family filter with safe search enforced.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "185.228.168.168",
+        "185.228.169.168"
+      ],
+      "ipv6": [
+        "2a0d:2a00:1::",
+        "2a0d:2a00:2::"
+      ],
+      "dns_over_tls": [
+        "family-filter-dns.cleanbrowsing.org"
+      ],
+      "dns_over_https": [
+        "https://doh.cleanbrowsing.org/doh/family-filter/"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": true
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://cleanbrowsing.org/",
+      "documentation": "https://cleanbrowsing.org/guides/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "comodo-secure-dns",
+    "name": "Comodo Secure DNS",
+    "provider": "Comodo",
+    "description": "Blocks malware, phishing and malicious sites.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "8.26.56.26",
+        "8.20.247.20"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.comodo.com/secure-dns/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "controld-unfiltered",
+    "name": "Control D Unfiltered",
+    "provider": "Control D",
+    "description": "Fast unfiltered resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "76.76.2.0",
+        "76.76.10.0"
+      ],
+      "ipv6": [
+        "2606:1a40::",
+        "2606:1a40:1::"
+      ],
+      "dns_over_tls": [
+        "p0.freedns.controld.com"
+      ],
+      "dns_over_https": [
+        "https://freedns.controld.com/p0"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://controld.com/",
+      "documentation": "https://docs.controld.com/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "controld-malware",
+    "name": "Control D Malware",
+    "provider": "Control D",
+    "description": "Blocks malware and phishing.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "76.76.2.1",
+        "76.76.10.1"
+      ],
+      "ipv6": [
+        "2606:1a40::1",
+        "2606:1a40:1::1"
+      ],
+      "dns_over_tls": [
+        "p1.freedns.controld.com"
+      ],
+      "dns_over_https": [
+        "https://freedns.controld.com/p1"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://controld.com/",
+      "documentation": "https://docs.controld.com/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "controld-ads-tracking",
+    "name": "Control D Ads & Trackers",
+    "provider": "Control D",
+    "description": "Blocks ads, trackers and malware.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "76.76.2.2",
+        "76.76.10.2"
+      ],
+      "ipv6": [
+        "2606:1a40::2",
+        "2606:1a40:1::2"
+      ],
+      "dns_over_tls": [
+        "p2.freedns.controld.com"
+      ],
+      "dns_over_https": [
+        "https://freedns.controld.com/p2"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://controld.com/",
+      "documentation": "https://docs.controld.com/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "controld-ads-tracking-social",
+    "name": "Control D Ads, Trackers & Social",
+    "provider": "Control D",
+    "description": "Blocks ads, trackers, malware and social networks.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "76.76.2.3",
+        "76.76.10.3"
+      ],
+      "ipv6": [
+        "2606:1a40::3",
+        "2606:1a40:1::3"
+      ],
+      "dns_over_tls": [
+        "p3.freedns.controld.com"
+      ],
+      "dns_over_https": [
+        "https://freedns.controld.com/p3"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://controld.com/",
+      "documentation": "https://docs.controld.com/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "controld-family",
+    "name": "Control D Family Friendly",
+    "provider": "Control D",
+    "description": "Blocks adult content plus ads and malware.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "76.76.2.4",
+        "76.76.10.4"
+      ],
+      "ipv6": [
+        "2606:1a40::4",
+        "2606:1a40:1::4"
+      ],
+      "dns_over_tls": [
+        "family.freedns.controld.com"
+      ],
+      "dns_over_https": [
+        "https://freedns.controld.com/family"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://controld.com/",
+      "documentation": "https://docs.controld.com/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dnssb",
+    "name": "DNS.SB",
+    "provider": "DNS.SB",
+    "description": "Privacy-focused public resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "185.222.222.222",
+        "45.11.45.11"
+      ],
+      "ipv6": [
+        "2a09::",
+        "2a11::"
+      ],
+      "dns_over_tls": [
+        "dot.sb"
+      ],
+      "dns_over_https": [
+        "https://doh.sb/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dns.sb/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "mullvad-standard",
+    "name": "Mullvad Standard",
+    "provider": "Mullvad",
+    "description": "No-logging resolver from Mullvad VPN.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "194.242.2.2"
+      ],
+      "ipv6": [
+        "2a07:e340::2"
+      ],
+      "dns_over_tls": [
+        "dns.mullvad.net"
+      ],
+      "dns_over_https": [
+        "https://dns.mullvad.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://mullvad.net/en/help/privacy-policy"
+    },
+    "links": {
+      "website": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls",
+      "documentation": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "mullvad-adblock",
+    "name": "Mullvad Adblock",
+    "provider": "Mullvad",
+    "description": "Blocks ads and trackers.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "194.242.2.3"
+      ],
+      "ipv6": [
+        "2a07:e340::3"
+      ],
+      "dns_over_tls": [
+        "adblock.dns.mullvad.net"
+      ],
+      "dns_over_https": [
+        "https://adblock.dns.mullvad.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://mullvad.net/en/help/privacy-policy"
+    },
+    "links": {
+      "website": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls",
+      "documentation": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "mullvad-base",
+    "name": "Mullvad Base",
+    "provider": "Mullvad",
+    "description": "Blocks ads, trackers and malware.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "194.242.2.4"
+      ],
+      "ipv6": [
+        "2a07:e340::4"
+      ],
+      "dns_over_tls": [
+        "base.dns.mullvad.net"
+      ],
+      "dns_over_https": [
+        "https://base.dns.mullvad.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://mullvad.net/en/help/privacy-policy"
+    },
+    "links": {
+      "website": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls",
+      "documentation": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "mullvad-extended",
+    "name": "Mullvad Extended",
+    "provider": "Mullvad",
+    "description": "Base filtering plus social media blocking.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "194.242.2.5"
+      ],
+      "ipv6": [
+        "2a07:e340::5"
+      ],
+      "dns_over_tls": [
+        "extended.dns.mullvad.net"
+      ],
+      "dns_over_https": [
+        "https://extended.dns.mullvad.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://mullvad.net/en/help/privacy-policy"
+    },
+    "links": {
+      "website": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls",
+      "documentation": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "mullvad-family",
+    "name": "Mullvad Family",
+    "provider": "Mullvad",
+    "description": "Extended filtering plus adult content and gambling.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "194.242.2.6"
+      ],
+      "ipv6": [
+        "2a07:e340::6"
+      ],
+      "dns_over_tls": [
+        "family.dns.mullvad.net"
+      ],
+      "dns_over_https": [
+        "https://family.dns.mullvad.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://mullvad.net/en/help/privacy-policy"
+    },
+    "links": {
+      "website": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls",
+      "documentation": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "mullvad-all",
+    "name": "Mullvad All",
+    "provider": "Mullvad",
+    "description": "Strictest Mullvad filtering list.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "194.242.2.9"
+      ],
+      "ipv6": [
+        "2a07:e340::9"
+      ],
+      "dns_over_tls": [
+        "all.dns.mullvad.net"
+      ],
+      "dns_over_https": [
+        "https://all.dns.mullvad.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://mullvad.net/en/help/privacy-policy"
+    },
+    "links": {
+      "website": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls",
+      "documentation": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "libredns",
+    "name": "LibreDNS",
+    "provider": "LibreDNS",
+    "description": "Uncensored, no-logging resolver in Greece.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "116.202.176.26"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [
+        "dot.libredns.gr"
+      ],
+      "dns_over_https": [
+        "https://doh.libredns.gr/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://libredns.gr/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "libredns-ads",
+    "name": "LibreDNS Ads Blocking",
+    "provider": "LibreDNS",
+    "description": "LibreDNS with ad blocking.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "116.202.176.61"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [
+        "dot.libredns.gr"
+      ],
+      "dns_over_https": [
+        "https://doh.libredns.gr/ads"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://libredns.gr/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dns0-eu",
+    "name": "DNS0.EU",
+    "provider": "DNS0.EU",
+    "description": "European resolver with threat protection.",
+    "category": [
+      "public",
+      "privacy",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "193.110.81.0",
+        "185.253.5.0"
+      ],
+      "ipv6": [
+        "2a0f:fc80::",
+        "2a0f:fc81::"
+      ],
+      "dns_over_tls": [
+        "dns0.eu"
+      ],
+      "dns_over_https": [
+        "https://dns0.eu/"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.dns0.eu/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dns0-eu-zero",
+    "name": "DNS0.EU ZERO",
+    "provider": "DNS0.EU",
+    "description": "Aggressive protection against newly registered and suspicious domains.",
+    "category": [
+      "public",
+      "privacy",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "193.110.81.9",
+        "185.253.5.9"
+      ],
+      "ipv6": [
+        "2a0f:fc80::9",
+        "2a0f:fc81::9"
+      ],
+      "dns_over_tls": [
+        "zero.dns0.eu"
+      ],
+      "dns_over_https": [
+        "https://zero.dns0.eu/"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.dns0.eu/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dns0-eu-kids",
+    "name": "DNS0.EU Kids",
+    "provider": "DNS0.EU",
+    "description": "Kid-safe filtering.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "193.110.81.1",
+        "185.253.5.1"
+      ],
+      "ipv6": [
+        "2a0f:fc80::1",
+        "2a0f:fc81::1"
+      ],
+      "dns_over_tls": [
+        "kids.dns0.eu"
+      ],
+      "dns_over_https": [
+        "https://kids.dns0.eu/"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": true
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.dns0.eu/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dns4eu-protective",
+    "name": "DNS4EU Protective",
+    "provider": "DNS4EU",
+    "description": "EU-backed resolver blocking malicious domains.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "86.54.11.1",
+        "86.54.11.201"
+      ],
+      "ipv6": [
+        "2a13:1001::86:54:11:1",
+        "2a13:1001::86:54:11:201"
+      ],
+      "dns_over_tls": [
+        "protective.joindns4.eu"
+      ],
+      "dns_over_https": [
+        "https://protective.joindns4.eu/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.joindns4.eu/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dns4eu-unfiltered",
+    "name": "DNS4EU Unfiltered",
+    "provider": "DNS4EU",
+    "description": "EU-backed resolver without filtering.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "86.54.11.100",
+        "86.54.11.200"
+      ],
+      "ipv6": [
+        "2a13:1001::86:54:11:100",
+        "2a13:1001::86:54:11:200"
+      ],
+      "dns_over_tls": [
+        "unfiltered.joindns4.eu"
+      ],
+      "dns_over_https": [
+        "https://unfiltered.joindns4.eu/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.joindns4.eu/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dns4eu-child",
+    "name": "DNS4EU Child Protection",
+    "provider": "DNS4EU",
+    "description": "Blocks malicious and adult content.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "86.54.11.12",
+        "86.54.11.212"
+      ],
+      "ipv6": [
+        "2a13:1001::86:54:11:12",
+        "2a13:1001::86:54:11:212"
+      ],
+      "dns_over_tls": [
+        "child.joindns4.eu"
+      ],
+      "dns_over_https": [
+        "https://child.joindns4.eu/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.joindns4.eu/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dns4eu-noads",
+    "name": "DNS4EU Ad Blocking",
+    "provider": "DNS4EU",
+    "description": "Blocks ads along with malicious domains.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "86.54.11.13",
+        "86.54.11.213"
+      ],
+      "ipv6": [
+        "2a13:1001::86:54:11:13",
+        "2a13:1001::86:54:11:213"
+      ],
+      "dns_over_tls": [
+        "noads.joindns4.eu"
+      ],
+      "dns_over_https": [
+        "https://noads.joindns4.eu/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.joindns4.eu/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "verisign-public-dns",
+    "name": "Verisign Public DNS",
+    "provider": "Verisign",
+    "description": "Stable, privacy-oriented public resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "64.6.64.6",
+        "64.6.65.6"
+      ],
+      "ipv6": [
+        "2620:74:1b::1:1",
+        "2620:74:1c::2:2"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.verisign.com/en_US/security-services/public-dns/index.xhtml",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "neustar-recursive",
+    "name": "UltraDNS Public Recursive",
+    "provider": "Vercara (Neustar)",
+    "description": "UltraDNS recursive resolver.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "156.154.70.1",
+        "156.154.71.1"
+      ],
+      "ipv6": [
+        "2610:a1:1018::1",
+        "2610:a1:1019::1"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://vercara.digicert.com/resources/ultradns-public-dns-service",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "neustar-threat",
+    "name": "UltraDNS Threat Protection",
+    "provider": "Vercara (Neustar)",
+    "description": "Blocks malware and phishing.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "156.154.70.2",
+        "156.154.71.2"
+      ],
+      "ipv6": [
+        "2610:a1:1018::2",
+        "2610:a1:1019::2"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://vercara.digicert.com/resources/ultradns-public-dns-service",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "neustar-family",
+    "name": "UltraDNS Family Secure",
+    "provider": "Vercara (Neustar)",
+    "description": "Threat protection plus adult content blocking.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "156.154.70.3",
+        "156.154.71.3"
+      ],
+      "ipv6": [
+        "2610:a1:1018::3",
+        "2610:a1:1019::3"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://vercara.digicert.com/resources/ultradns-public-dns-service",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "neustar-business",
+    "name": "UltraDNS Business Secure",
+    "provider": "Vercara (Neustar)",
+    "description": "Threat protection plus content filtering for business.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "156.154.70.5",
+        "156.154.71.5"
+      ],
+      "ipv6": [
+        "2610:a1:1018::5",
+        "2610:a1:1019::5"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://vercara.digicert.com/resources/ultradns-public-dns-service",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "level3-lumen",
+    "name": "Level3 / Lumen",
+    "provider": "Lumen",
+    "description": "Long-running ISP-grade public resolver.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "4.2.2.1",
+        "4.2.2.2"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.lumen.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "yandex-basic",
+    "name": "Yandex DNS Basic",
+    "provider": "Yandex",
+    "description": "Fast resolver, no filtering.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "77.88.8.8",
+        "77.88.8.1"
+      ],
+      "ipv6": [
+        "2a02:6b8::feed:0ff",
+        "2a02:6b8:0:1::feed:0ff"
+      ],
+      "dns_over_tls": [
+        "common.dot.dns.yandex.net"
+      ],
+      "dns_over_https": [
+        "https://common.dot.dns.yandex.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dns.yandex.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "yandex-safe",
+    "name": "Yandex DNS Safe",
+    "provider": "Yandex",
+    "description": "Blocks malicious and fraudulent sites.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "77.88.8.88",
+        "77.88.8.2"
+      ],
+      "ipv6": [
+        "2a02:6b8::feed:bad",
+        "2a02:6b8:0:1::feed:bad"
+      ],
+      "dns_over_tls": [
+        "safe.dot.dns.yandex.net"
+      ],
+      "dns_over_https": [
+        "https://safe.dot.dns.yandex.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dns.yandex.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "yandex-family",
+    "name": "Yandex DNS Family",
+    "provider": "Yandex",
+    "description": "Blocks malicious and adult sites.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "77.88.8.7",
+        "77.88.8.3"
+      ],
+      "ipv6": [
+        "2a02:6b8::feed:a11",
+        "2a02:6b8:0:1::feed:a11"
+      ],
+      "dns_over_tls": [
+        "family.dot.dns.yandex.net"
+      ],
+      "dns_over_https": [
+        "https://family.dot.dns.yandex.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dns.yandex.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "alidns",
+    "name": "AliDNS",
+    "provider": "Alibaba Cloud",
+    "description": "Alibaba public resolver, widely used in China.",
+    "category": [
+      "public",
+      "general",
+      "regional-cn"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "223.5.5.5",
+        "223.6.6.6"
+      ],
+      "ipv6": [
+        "2400:3200::1",
+        "2400:3200:baba::1"
+      ],
+      "dns_over_tls": [
+        "dns.alidns.com"
+      ],
+      "dns_over_https": [
+        "https://dns.alidns.com/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://alidns.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dnspod-public",
+    "name": "DNSPod Public DNS+",
+    "provider": "Tencent",
+    "description": "Tencent public resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-cn"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "119.29.29.29",
+        "182.254.116.116"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [
+        "dot.pub"
+      ],
+      "dns_over_https": [
+        "https://doh.pub/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.dnspod.cn/products/publicdns",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "114dns-normal",
+    "name": "114DNS Normal",
+    "provider": "114DNS",
+    "description": "Popular Chinese public resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-cn"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "114.114.114.114",
+        "114.114.115.115"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.114dns.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "114dns-safe",
+    "name": "114DNS Safe",
+    "provider": "114DNS",
+    "description": "Blocks malicious sites.",
+    "category": [
+      "public",
+      "security",
+      "regional-cn"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "114.114.114.119",
+        "114.114.115.119"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.114dns.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "114dns-family",
+    "name": "114DNS Family",
+    "provider": "114DNS",
+    "description": "Blocks malicious and adult sites.",
+    "category": [
+      "public",
+      "family",
+      "regional-cn"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "114.114.114.110",
+        "114.114.115.110"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.114dns.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "baidu-dns",
+    "name": "Baidu Public DNS",
+    "provider": "Baidu",
+    "description": "Baidu public resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-cn"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "180.76.76.76"
+      ],
+      "ipv6": [
+        "2400:da00::6666"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dudns.baidu.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cnnic-sdns",
+    "name": "CNNIC SDNS",
+    "provider": "CNNIC",
+    "description": "Chinese registry public resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-cn"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "1.2.4.8",
+        "210.2.4.8"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://sdns.cn/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dnspai",
+    "name": "DNSPai",
+    "provider": "DNSPai",
+    "description": "Chinese public resolver with malware blocking.",
+    "category": [
+      "public",
+      "security",
+      "regional-cn"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "101.226.4.6",
+        "218.30.118.6"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.dnspai.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "opennic-anycast",
+    "name": "OpenNIC Anycast",
+    "provider": "OpenNIC",
+    "description": "Community resolver supporting alternative TLDs.",
+    "category": [
+      "public",
+      "community",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "185.121.177.177",
+        "169.239.202.202"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.opennic.org/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dns-watch",
+    "name": "DNS.WATCH",
+    "provider": "DNS.WATCH",
+    "description": "No-logging, uncensored German resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "84.200.69.80",
+        "84.200.70.40"
+      ],
+      "ipv6": [
+        "2001:1608:10:25::1c04:b12f",
+        "2001:1608:10:25::9249:d69b"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dns.watch/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "uncensoreddns",
+    "name": "UncensoredDNS",
+    "provider": "UncensoredDNS",
+    "description": "Danish uncensored resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "91.239.100.100",
+        "89.233.43.71"
+      ],
+      "ipv6": [
+        "2001:67c:28a4::",
+        "2a01:3a0:53:53::"
+      ],
+      "dns_over_tls": [
+        "unicast.uncensoreddns.org"
+      ],
+      "dns_over_https": [
+        "https://unicast.uncensoreddns.org/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://blog.uncensoreddns.org/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "digitale-gesellschaft",
+    "name": "Digitale Gesellschaft",
+    "provider": "Digitale Gesellschaft",
+    "description": "Swiss non-profit, no-logging resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "185.95.218.42",
+        "185.95.218.43"
+      ],
+      "ipv6": [
+        "2a02:c205:3001:4558::1",
+        "2a02:c205:3001:4558::2"
+      ],
+      "dns_over_tls": [
+        "dns.digitale-gesellschaft.ch"
+      ],
+      "dns_over_https": [
+        "https://dns.digitale-gesellschaft.ch/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.digitale-gesellschaft.ch/dns/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "digitalcourage",
+    "name": "Digitalcourage",
+    "provider": "Digitalcourage e.V.",
+    "description": "German non-profit resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "5.9.164.112"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [
+        "dns3.digitalcourage.de"
+      ],
+      "dns_over_https": [
+        "https://dns3.digitalcourage.de/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://digitalcourage.de/support/zensurfreier-dns-server",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cira-private",
+    "name": "CIRA Canadian Shield Private",
+    "provider": "CIRA",
+    "description": "Canadian-hosted resolver, no filtering.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "149.112.121.10",
+        "149.112.122.10"
+      ],
+      "ipv6": [
+        "2620:10a:80bb::10",
+        "2620:10a:80bc::10"
+      ],
+      "dns_over_tls": [
+        "private.canadianshield.cira.ca"
+      ],
+      "dns_over_https": [
+        "https://private.canadianshield.cira.ca/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.cira.ca/en/canadian-shield/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cira-protected",
+    "name": "CIRA Canadian Shield Protected",
+    "provider": "CIRA",
+    "description": "Blocks malware and phishing.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "149.112.121.20",
+        "149.112.122.20"
+      ],
+      "ipv6": [
+        "2620:10a:80bb::20",
+        "2620:10a:80bc::20"
+      ],
+      "dns_over_tls": [
+        "protected.canadianshield.cira.ca"
+      ],
+      "dns_over_https": [
+        "https://protected.canadianshield.cira.ca/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.cira.ca/en/canadian-shield/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cira-family",
+    "name": "CIRA Canadian Shield Family",
+    "provider": "CIRA",
+    "description": "Blocks malware, phishing and adult content.",
+    "category": [
+      "public",
+      "family",
+      "filtering"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "149.112.121.30",
+        "149.112.122.30"
+      ],
+      "ipv6": [
+        "2620:10a:80bb::30",
+        "2620:10a:80bc::30"
+      ],
+      "dns_over_tls": [
+        "family.canadianshield.cira.ca"
+      ],
+      "dns_over_https": [
+        "https://family.canadianshield.cira.ca/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": true,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.cira.ca/en/canadian-shield/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "safedns",
+    "name": "SafeDNS",
+    "provider": "SafeDNS",
+    "description": "Content and threat filtering resolver.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "195.46.39.39",
+        "195.46.39.40"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.safedns.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "hurricane-electric",
+    "name": "Hurricane Electric",
+    "provider": "Hurricane Electric",
+    "description": "Public resolver from the HE backbone.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "74.82.42.42"
+      ],
+      "ipv6": [
+        "2001:470:20::2"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://he.net/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "quad101",
+    "name": "Quad101",
+    "provider": "TWNIC",
+    "description": "Taiwan Network Information Center resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-tw"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "101.101.101.101",
+        "101.102.103.104"
+      ],
+      "ipv6": [
+        "2001:de4::101",
+        "2001:de4::102"
+      ],
+      "dns_over_tls": [
+        "101.101.101.101"
+      ],
+      "dns_over_https": [
+        "https://dns.twnic.tw/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://101.101.101.101/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "switch-ch",
+    "name": "SWITCH DNS",
+    "provider": "SWITCH",
+    "description": "Swiss academic network resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "130.59.31.248",
+        "130.59.31.251"
+      ],
+      "ipv6": [
+        "2001:620:0:ff::2",
+        "2001:620:0:ff::3"
+      ],
+      "dns_over_tls": [
+        "dns.switch.ch"
+      ],
+      "dns_over_https": [
+        "https://dns.switch.ch/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.switch.ch/security/info/public-dns/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "fdn",
+    "name": "French Data Network",
+    "provider": "FDN",
+    "description": "French non-profit ISP resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "80.67.169.12",
+        "80.67.169.40"
+      ],
+      "ipv6": [
+        "2001:910:800::12",
+        "2001:910:800::40"
+      ],
+      "dns_over_tls": [
+        "ns0.fdn.fr"
+      ],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.fdn.fr/actions/dns/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "applied-privacy",
+    "name": "Applied Privacy",
+    "provider": "Foundation for Applied Privacy",
+    "description": "Austrian privacy foundation resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "146.255.56.98"
+      ],
+      "ipv6": [
+        "2a01:4f8:c0c:83ed::1"
+      ],
+      "dns_over_tls": [
+        "dot1.applied-privacy.net"
+      ],
+      "dns_over_https": [
+        "https://doh.appliedprivacy.net/query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://appliedprivacy.net/services/dns/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "wikimedia-dns",
+    "name": "Wikimedia DNS",
+    "provider": "Wikimedia Foundation",
+    "description": "Resolver run by the Wikimedia Foundation.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "185.71.138.138"
+      ],
+      "ipv6": [
+        "2001:67c:930::1"
+      ],
+      "dns_over_tls": [
+        "wikimedia-dns.org"
+      ],
+      "dns_over_https": [
+        "https://wikimedia-dns.org/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://meta.wikimedia.org/wiki/Wikimedia_DNS",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "ffmuc",
+    "name": "Freifunk München",
+    "provider": "Freifunk München",
+    "description": "Community-run resolver in Germany.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "5.1.66.255",
+        "185.150.99.255"
+      ],
+      "ipv6": [
+        "2001:678:e68:f000::",
+        "2001:678:ed0:f000::"
+      ],
+      "dns_over_tls": [
+        "dot.ffmuc.net"
+      ],
+      "dns_over_https": [
+        "https://doh.ffmuc.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://ffmuc.net/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "njalla",
+    "name": "Njalla DNS",
+    "provider": "Njalla",
+    "description": "Privacy-focused resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "95.215.19.53"
+      ],
+      "ipv6": [
+        "2001:67c:2354:2::53"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [
+        "https://dns.njal.la/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dns.njal.la/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "nextdns",
+    "name": "NextDNS",
+    "provider": "NextDNS",
+    "description": "Configurable cloud DNS with filtering, anycast without a profile.",
+    "category": [
+      "public",
+      "privacy",
+      "customizable"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "45.90.28.0",
+        "45.90.30.0"
+      ],
+      "ipv6": [
+        "2a07:a8c0::",
+        "2a07:a8c1::"
+      ],
+      "dns_over_tls": [
+        "dns.nextdns.io"
+      ],
+      "dns_over_https": [
+        "https://dns.nextdns.io/"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": "https://nextdns.io/privacy"
+    },
+    "links": {
+      "website": "https://nextdns.io/",
+      "documentation": "https://help.nextdns.io/"
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "alternate-dns",
+    "name": "Alternate DNS",
+    "provider": "Alternate DNS",
+    "description": "Ad-blocking public resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "76.76.19.19",
+        "76.223.122.150"
+      ],
+      "ipv6": [
+        "2602:fcbc::ad",
+        "2602:fcbc:2::ad"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://alternate-dns.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dyn-internet-guide",
+    "name": "Dyn Internet Guide",
+    "provider": "Oracle Dyn",
+    "description": "Public resolver from Dyn.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "216.146.35.35",
+        "216.146.36.36"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.oracle.com/cloud/networking/dns/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "smartviper",
+    "name": "SmartViper",
+    "provider": "SmartViper",
+    "description": "Public resolver.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "208.76.50.50",
+        "208.76.51.51"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.smartviper.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "puntcat",
+    "name": "Punt CAT",
+    "provider": "Fundació puntCAT",
+    "description": "Catalan non-profit resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "109.69.8.51"
+      ],
+      "ipv6": [
+        "2a00:1508:0:4::9"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.servidordenoms.cat/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dnsforge",
+    "name": "DNSForge",
+    "provider": "DNSForge",
+    "description": "Ad and tracker blocking resolver in Germany.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "176.9.93.198",
+        "176.9.1.117"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [
+        "dnsforge.de"
+      ],
+      "dns_over_https": [
+        "https://dnsforge.de/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dnsforge.de/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "seby",
+    "name": "Seby DNS",
+    "provider": "Seby",
+    "description": "Privacy-oriented independent resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "45.76.113.31"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [
+        "dot.seby.io"
+      ],
+      "dns_over_https": [
+        "https://doh-2.seby.io/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://dnscrypt.seby.io/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "tiar-app",
+    "name": "Tiar App DNS",
+    "provider": "Tiar App",
+    "description": "Independent no-log resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "174.138.21.128"
+      ],
+      "ipv6": [
+        "2400:6180:0:d0::5f6e:4001"
+      ],
+      "dns_over_tls": [
+        "dot.tiar.app"
+      ],
+      "dns_over_https": [
+        "https://doh.tiar.app/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://tiar.app/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "openbld",
+    "name": "OpenBLD",
+    "provider": "OpenBLD",
+    "description": "Blocks ads, trackers and malware.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "146.112.41.2"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [
+        "ada.openbld.net"
+      ],
+      "dns_over_https": [
+        "https://ada.openbld.net/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://openbld.net/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "gcore",
+    "name": "Gcore Public DNS",
+    "provider": "Gcore",
+    "description": "Gcore anycast resolver.",
+    "category": [
+      "public",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "95.85.95.85",
+        "2.56.220.2"
+      ],
+      "ipv6": [
+        "2a03:90c0:999d::1",
+        "2a03:90c0:9992::1"
+      ],
+      "dns_over_tls": [],
+      "dns_over_https": [
+        "https://dns.gcore.com/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://gcore.com/public-dns",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "cz-nic-odvr",
+    "name": "CZ.NIC ODVR",
+    "provider": "CZ.NIC",
+    "description": "Czech registry open DNSSEC-validating resolver.",
+    "category": [
+      "public",
+      "privacy",
+      "general"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "193.17.47.1",
+        "185.43.135.1"
+      ],
+      "ipv6": [
+        "2001:148f:ffff::1",
+        "2001:148f:fffe::1"
+      ],
+      "dns_over_tls": [
+        "odvr.nic.cz"
+      ],
+      "dns_over_https": [
+        "https://odvr.nic.cz/doh"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.nic.cz/odvr/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "comss-one",
+    "name": "Comss.one DNS",
+    "provider": "Comss.one",
+    "description": "Russian-community resolver blocking ads, trackers and malware.",
+    "category": [
+      "public",
+      "privacy",
+      "adblock"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "83.220.169.155",
+        "212.109.195.93"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [
+        "dns.comss.one"
+      ],
+      "dns_over_https": [
+        "https://dns.comss.one/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": true,
+      "tracker_blocking": true,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.comss.ru/page.php?id=7315",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "skydns-ru",
+    "name": "SkyDNS",
+    "provider": "SkyDNS",
+    "description": "Russian content-filtering resolver.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "193.58.251.251"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.skydns.ru/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "dnsfilter",
+    "name": "DNSFilter",
+    "provider": "DNSFilter",
+    "description": "Threat-blocking resolver.",
+    "category": [
+      "public",
+      "security"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "103.247.36.36",
+        "103.247.37.37"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": true,
+      "phishing_blocking": true,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.dnsfilter.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "rethinkdns",
+    "name": "RethinkDNS",
+    "provider": "Rethink DNS",
+    "description": "Configurable DoH/DoT resolver with on-device or cloud blocklists.",
+    "category": [
+      "public",
+      "privacy",
+      "customizable"
+    ],
+    "endpoints": {
+      "ipv4": [],
+      "ipv6": [],
+      "dns_over_tls": [
+        "sky.rethinkdns.com"
+      ],
+      "dns_over_https": [
+        "https://sky.rethinkdns.com/dns-query"
+      ],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": true,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://rethinkdns.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "hinet",
+    "name": "HiNet DNS",
+    "provider": "Chunghwa Telecom",
+    "description": "Taiwan ISP resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-tw"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "168.95.1.1",
+        "168.95.192.1"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.hinet.net/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "kt-dns",
+    "name": "KT DNS",
+    "provider": "KT Corporation",
+    "description": "Korea Telecom resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-kr"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "168.126.63.1",
+        "168.126.63.2"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.kt.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "sk-broadband",
+    "name": "SK Broadband DNS",
+    "provider": "SK Broadband",
+    "description": "Korean ISP resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-kr"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "210.220.163.82",
+        "219.250.36.130"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.skbroadband.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  },
+  {
+    "id": "lg-uplus",
+    "name": "LG U+ DNS",
+    "provider": "LG U+",
+    "description": "Korean ISP resolver.",
+    "category": [
+      "public",
+      "general",
+      "regional-kr"
+    ],
+    "endpoints": {
+      "ipv4": [
+        "164.124.101.2",
+        "203.248.252.2"
+      ],
+      "ipv6": [],
+      "dns_over_tls": [],
+      "dns_over_https": [],
+      "dns_over_quic": []
+    },
+    "features": {
+      "dnssec": false,
+      "ecs": false,
+      "ad_blocking": false,
+      "tracker_blocking": false,
+      "malware_blocking": false,
+      "phishing_blocking": false,
+      "adult_content_filtering": false,
+      "safe_search": false
+    },
+    "privacy": {
+      "logging_policy": "See provider documentation",
+      "privacy_policy_url": null
+    },
+    "links": {
+      "website": "https://www.lguplus.com/",
+      "documentation": null
+    },
+    "metadata": {
+      "status": "active",
+      "verification_status": "unverified",
+      "last_verified": null,
+      "notes": []
+    }
+  }
+]
